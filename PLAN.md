@@ -410,7 +410,10 @@ What that changes, concretely:
 Strong stays the logger; the repo renders the week to a read-only home-screen
 PWA over a private network (build order step 4). The toolchain is not the
 reason: EAS Build compiles and signs iOS on hosted macOS workers, so no Mac is
-needed and there is none in the house. The reasons are that a $75 Hevy lifetime buys the same
+needed and there is none in the house. The device install is what costs: an
+ad-hoc provisioning profile needs the $99/yr Apple Developer Program, and the
+no-cost 7-day route runs through Xcode, so it is closed without a Mac. The reasons
+for rejecting native anyway are that a $74.99 Hevy lifetime buys the same
 escape from the weekly export ritual, and the two things native would add — a
 rest timer that fires with the screen off, and a Watch app — are wants, not
 needs, for a program that adapts weekly.
